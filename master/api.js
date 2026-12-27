@@ -147,6 +147,11 @@
 		loadLua: false,
 
 		/**
+		 * @type {boolean} try English Translation Project (`SystemEN/`) files before `System/` ?
+		 */
+		usingEnglishProject: false,
+
+		/**
 		 * @type {function} callback to execute once roBrowser is ready
 		 */
 		onReady: null,
@@ -164,7 +169,7 @@
 		/**
 		 * @type {string} web-server api: 'http://<yourserverip>:<port>/' (used only to electron build)
 		 */
-		webserverAddress: null,
+		webserverAddress: 'http://127.0.0.1:8888',
 
 		/**
 		 * @type {boolean}dump packet as hex in console ?
